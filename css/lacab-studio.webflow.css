@@ -4586,3 +4586,10 @@ figcaption {
 .grid-partners.is-wrap .text-size-medium.text-color-black {
   display: block;
 }
+
+/* Desktop : les cinq partenaires répartis sur toute la largeur */
+@media screen and (min-width: 992px) {
+  .grid-partners.is-wrap {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
