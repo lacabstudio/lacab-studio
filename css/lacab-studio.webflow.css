@@ -4593,3 +4593,69 @@ figcaption {
     grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }
+
+/* Agenda des représentations */
+.section_agenda {
+  background-color: var(--light-grey);
+}
+
+.agenda_list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--dark-grey);
+}
+
+.agenda_item {
+  display: grid;
+  grid-template-columns: 16rem 1fr;
+  gap: 2rem;
+  align-items: center;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--dark-grey);
+}
+
+.agenda_date {
+  display: flex;
+  flex-direction: column;
+}
+
+.agenda_day {
+  color: var(--accent);
+  font-family: Akira Expanded, Impact, sans-serif;
+  font-size: 3.5rem;
+  line-height: 1;
+}
+
+.agenda_month {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.agenda_booking {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.agenda_booking p {
+  margin-bottom: 0;
+}
+
+.agenda_booking a:not(.button) {
+  overflow-wrap: anywhere;
+}
+
+@media screen and (max-width: 767px) {
+  .agenda_item {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .agenda_booking .button {
+    width: 100%;
+  }
+}
