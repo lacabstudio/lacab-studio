@@ -4659,3 +4659,10 @@ figcaption {
     width: 100%;
   }
 }
+
+/* Synopsis : colonne de gauche plus large (texte), colonne de droite (équipe + dossier artistique) */
+@media screen and (min-width: 992px) {
+  .text-grid.is-synopsis {
+    grid-template-columns: 1.3fr 0.7fr;
+  }
+}
