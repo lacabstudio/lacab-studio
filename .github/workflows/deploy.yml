@@ -32,7 +32,7 @@ jobs:
              projets/vis-ton-livre.html \
              public/projets/
           # Assets
-          cp -r css js fonts images public/
+          cp -r css js fonts images documents public/
           # Fichiers GitHub Pages
           cp CNAME .nojekyll public/
 
